@@ -1,0 +1,20 @@
+{
+  "name": "affiliate-tracker-e2e",
+  "version": "1.0.0",
+  "description": "Affiliate tracker E2E automation tests with Playwright",
+  "main": "index.js",
+  "scripts": {"test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.7.0",
+    "dotenv": "^17.4.2",
+    "typescript": "^6.0.3"
+  }
+}
